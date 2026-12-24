@@ -1,4 +1,4 @@
-# Protominds — legal pages
+# PROTOMINDS — legal pages
 
 Public, static legal documents served via GitHub Pages.
 
@@ -10,5 +10,8 @@ The ADEM privacy policy is the URL registered against the app
 `io.protominds.ring` in Google Play Console. Play fetches it directly, so this
 repository must stay public and the path must not change.
 
-Source of record for the policy text is `docs/PRIVACY.md` in the ADEM app
-repository; edits should be made there and mirrored here.
+Source of record for the policy text is `ring-companion-app/docs/PRIVACY.md` in
+the ADEM app repository; edits should be made there and mirrored here.
+
+Company name, address and contact follow the imprint at
+https://www.protominds.io/imprint. Update them here when the imprint changes.
